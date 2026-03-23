@@ -1,0 +1,7 @@
+Best average filter (reconstructed from results_v3\full_results_gpu.csv):
+Filter: butterworth_n2
+Y cutoff: 0.15000000
+C cutoff: 0.03500000
+Average PSNR (Y best): 30.6828 dB
+
+Average control (noisy) PSNR across batches: 22.4767 dB

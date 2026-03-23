@@ -1,0 +1,14 @@
+Batch 033 results
+Control (noisy) PSNR: 19.819360 dB
+
+Batch-best filter:
+  Filter: gaussian
+  Y cutoff: 0.15000000
+  C cutoff: 0.03500000
+  PSNR: 29.425351 dB
+
+Overall-best filter (from averages):
+  Filter: butterworth_n2
+  Y cutoff: 0.15000000
+  C cutoff: 0.03500000
+  PSNR on this batch: 29.326738 dB
